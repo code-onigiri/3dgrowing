@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.codeonigiri.threedgrowing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlantStateMixin",
+    "CropGrowthMixin",
+    "CropLightMixin",
+    "StemGrowthMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
